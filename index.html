@@ -251,8 +251,8 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
   <li><label><input type="checkbox" data-k="coat-wife" checked><span>Wife's coat: Columbia Ava Alpine II, waterproof and insulated. Bought 23 Dec.</span></label></li>
   <li><label><input type="checkbox" data-k="coat-mine"><span>Your coat: Columbia Element Blocker III Interchange (waterproof 3-in-1), or similar. Buy in Thessaloniki on 27 Dec. Try it on over the fleece and lift your arms before paying. Call the Columbia Outlet (2310 471780) on 24 Dec and ask them to hold M and L.</span></label></li>
   <li><label><input type="checkbox" data-k="gloves"><span>Gloves in <b>large</b>: insulated, waterproof, touchscreen fingertips</span></label></li>
-  <li><label><input type="checkbox" data-k="hats" checked><span>Warm hats and scarves for both of you. Already have./span></label></li>
-  <li><label><input type="checkbox" data-k="shoes" checked><span>Waterproof shoes with good grip (icy path up to Neuschwanstein, snow possible in Munich). Already have./span></label></li>
+  <li><label><input type="checkbox" data-k="hats" checked><span>Warm hats and scarves for both of you. Already have.</span></label></li>
+  <li><label><input type="checkbox" data-k="shoes" checked><span>Waterproof shoes with good grip (icy path up to Neuschwanstein, snow possible in Munich). Already have.</span></label></li>
 </ul>
 <script>
 document.querySelectorAll('.shop input').forEach(function(c){var k='shop-'+c.dataset.k;var v=localStorage.getItem(k);if(v!==null)c.checked=v==='1';c.addEventListener('change',function(){localStorage.setItem(k,c.checked?'1':'0')})});
