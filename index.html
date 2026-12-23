@@ -118,8 +118,11 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
   <h3>Sun 27 Dec · Fly to Germany</h3>
   <div class="sub">Kozani → Thessaloniki Airport (SKG) → Memmingen Airport (FMM)</div>
   <ul class="tl">
+    <li><span class="t">10:45</span><span>Leave Kozani for Thessaloniki (about 1 h 45).</span></li>
+    <li><span class="t">12:30</span><span>🛍 Coat shopping. <b>Columbia Outlet Store</b>, Leof. Georgikis Scholis 43 (<a href="https://www.google.com/maps/search/Columbia+Sportswear+Outlet+Store+Thessaloniki">map</a>, 2310 471780), open 11:00–20:00. Look for the Element Blocker III Interchange in M and L. Backup: <b>Mediterranean Cosmos</b> mall (Columbia 2310 473605, The North Face, Intersport), 11:00–20:00, about 15 minutes from the airport. Get gloves in large and eat here.</span></li>
+    <li><span class="t">16:30</span><span>Drive to Park &amp; Fly, about 15 minutes.</span></li>
     <li><span class="t">17:00</span><span>🅿 Drop the car at <b>Park &amp; Fly</b>, 15th km Thessaloniki–Michaniona road (<a href="https://www.google.com/maps/search/Park+%26+Fly+Thessaloniki+airport+parking">map</a>, +30 2310 471455). Open-air spot, €33, pay there. Keep your car key. Free shuttle to the terminal. <span class="tag ok">Booked</span></span></li>
-    <li><span class="t">by 18:10</span><span>At Thessaloniki Airport, 2 hours before the flight. Kozani to Park &amp; Fly is about 1 h 45 by road.</span></li>
+    <li><span class="t">by 18:10</span><span>At Thessaloniki Airport, 2 hours before the flight.</span></li>
     <li><span class="t">20:10</span><span>✈ <b>Ryanair FR1879</b>, Thessaloniki → Memmingen. Priority with 2 cabin bags each and reserved seats. <span class="tag ok">Booked</span></span></li>
     <li><span class="t">21:30</span><span>Land in Memmingen (German time). Take a taxi or the airport bus into town, about 15 minutes.</span></li>
     <li><span class="t">by 00:00</span><span>🛏 <b>Limehome Memmingen Maximilians</b>, Maximilianstraße 26, 87700 Memmingen. Check-in is self-service until midnight. It's a suite with a kitchen, a few minutes' walk from Memmingen station. <span class="tag ok">Booked</span></span></li>
@@ -245,10 +248,14 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
 <ul class="todo-list shop">
   <li><label><input type="checkbox" data-k="bottles"><span>Travel bottles (100 ml max each, in a clear 1-litre bag for Ryanair security)</span></label></li>
   <li><label><input type="checkbox" data-k="tags"><span>Luggage tags for the suitcases</span></label></li>
-  <li><label><input type="checkbox" data-k="coats"><span>Big warm coats for both of you (Füssen and Munich are around −5 to 3 °C at the end of December)</span></label></li>
+  <li><label><input type="checkbox" data-k="coat-wife" checked><span>Wife's coat: Columbia Ava Alpine II, waterproof and insulated. Bought 23 Dec.</span></label></li>
+  <li><label><input type="checkbox" data-k="coat-tyler"><span>Your coat: Columbia Element Blocker III Interchange (waterproof 3-in-1), or similar. Buy in Thessaloniki on 27 Dec. Try it on over the fleece and lift your arms before paying. Call the Columbia Outlet (2310 471780) on 24 Dec and ask them to hold M and L.</span></label></li>
+  <li><label><input type="checkbox" data-k="gloves"><span>Gloves in <b>large</b>: insulated, waterproof, touchscreen fingertips</span></label></li>
+  <li><label><input type="checkbox" data-k="hats"><span>Warm hats and scarves for both of you</span></label></li>
+  <li><label><input type="checkbox" data-k="shoes"><span>Waterproof shoes with good grip (icy path up to Neuschwanstein, snow possible in Munich)</span></label></li>
 </ul>
 <script>
-document.querySelectorAll('.shop input').forEach(function(c){var k='shop-'+c.dataset.k;c.checked=localStorage.getItem(k)==='1';c.addEventListener('change',function(){localStorage.setItem(k,c.checked?'1':'0')})});
+document.querySelectorAll('.shop input').forEach(function(c){var k='shop-'+c.dataset.k;var v=localStorage.getItem(k);if(v!==null)c.checked=v==='1';c.addEventListener('change',function(){localStorage.setItem(k,c.checked?'1':'0')})});
 </script>
 
 </main>
