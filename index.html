@@ -55,6 +55,9 @@ td.date{white-space:nowrap;font-weight:700}
 .todo-list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin:0;list-style:none}
 .todo-list li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline}
 .todo-list li:last-child{border-bottom:0}
+.shop label{display:flex;gap:10px;align-items:center;cursor:pointer;width:100%}
+.shop input{width:20px;height:20px;accent-color:var(--blue);flex:none}
+.shop input:checked+span{text-decoration:line-through;color:var(--mute)}
 footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40px}
 @media (max-width:640px){
   header h1{font-size:1.5rem}
@@ -196,17 +199,6 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
   </ul>
 </div>
 
-<h2>Still to do</h2>
-<ul class="todo-list">
-  <li><span class="tag todo">To do</span><span>Book the Kozani nights (25–27 Dec), unless you're staying with family.</span></li>
-  <li><span class="tag pending">Waiting</span><span>Munich Airbnb (30 Dec – 2 Jan). If the host doesn't reply soon, book the Moxy Ostbahnhof backup.</span></li>
-  <li><span class="tag todo">To do</span><span>Book Thessaloniki for the night of 2 Jan.</span></li>
-  <li><span class="tag todo">To do</span><span>Limehome online check-in with ID before 27 Dec, to get the door code.</span></li>
-  <li><span class="tag todo">To do</span><span>Tell Hotel Hirsch your arrival time (bags around 12:45, check-in after the castle). Free cancellation ends 25 Dec 23:59.</span></li>
-  <li><span class="tag todo">To do</span><span>Pick trains: Memmingen → Füssen (28 Dec), Füssen → Munich (30 Dec) and Munich → Nuremberg (2 Jan). The Deutschlandticket or a Bayern-Ticket may be cheaper than single tickets for the regional legs.</span></li>
-  <li><span class="tag todo">To do</span><span>Ryanair check-in opens 24 hours before each flight (online check-in is free; at the airport it costs extra).</span></li>
-</ul>
-
 <h2>Places</h2>
 <div class="grid">
   <div class="card">
@@ -235,7 +227,30 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
   </div>
 </div>
 
+<h2>Still to do</h2>
+<ul class="todo-list">
+  <li><span class="tag todo">To do</span><span>Book the Kozani nights (25–27 Dec), unless you're staying with family.</span></li>
+  <li><span class="tag pending">Waiting</span><span>Munich Airbnb (30 Dec – 2 Jan). If the host doesn't reply soon, book the Moxy Ostbahnhof backup.</span></li>
+  <li><span class="tag todo">To do</span><span>Book Thessaloniki for the night of 2 Jan.</span></li>
+  <li><span class="tag todo">To do</span><span>Limehome online check-in with ID before 27 Dec, to get the door code.</span></li>
+  <li><span class="tag todo">To do</span><span>Tell Hotel Hirsch your arrival time (bags around 12:45, check-in after the castle). Free cancellation ends 25 Dec 23:59.</span></li>
+  <li><span class="tag todo">To do</span><span>Pick trains: Memmingen → Füssen (28 Dec), Füssen → Munich (30 Dec) and Munich → Nuremberg (2 Jan). The Deutschlandticket or a Bayern-Ticket may be cheaper than single tickets for the regional legs.</span></li>
+  <li><span class="tag todo">To do</span><span>Ryanair check-in opens 24 hours before each flight (online check-in is free; at the airport it costs extra).</span></li>
+  <li><span class="tag todo">To do</span><span>Thessaloniki airport parking (27 Dec – 2 Jan): official lot P8 "Long Term Value", about €40, no booking needed. Drive in, pay when you leave, walk to the terminal.</span></li>
+</ul>
+
+<h2>Shopping list</h2>
+<p style="color:var(--mute);margin:-6px 0 10px">Tap to tick off. Ticks are saved on this phone only.</p>
+<ul class="todo-list shop">
+  <li><label><input type="checkbox" data-k="bottles"><span>Travel bottles (100 ml max each, in a clear 1-litre bag for Ryanair security)</span></label></li>
+  <li><label><input type="checkbox" data-k="tags"><span>Luggage tags for the suitcases</span></label></li>
+  <li><label><input type="checkbox" data-k="coats"><span>Big warm coats for both of you (Füssen and Munich are around −5 to 3 °C at the end of December)</span></label></li>
+</ul>
+<script>
+document.querySelectorAll('.shop input').forEach(function(c){var k='shop-'+c.dataset.k;c.checked=localStorage.getItem(k)==='1';c.addEventListener('change',function(){localStorage.setItem(k,c.checked?'1':'0')})});
+</script>
+
 </main>
-<footer>Last updated 17 Dec 2026 · Emergency number in Germany and Greece: 112</footer>
+<footer>Last updated 23 Dec 2026 · Emergency number in Germany and Greece: 112</footer>
 </body>
 </html>
