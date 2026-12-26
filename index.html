@@ -17,6 +17,7 @@ header{background:linear-gradient(135deg,#0f2f57,#1f5fa8);color:#fff;padding:36p
 header .wrap{max-width:980px;margin:0 auto}
 header h1{margin:0 0 6px;font-size:2rem;line-height:1.2}
 header p{margin:0;opacity:.9}
+header a.drive{display:inline-block;margin-top:14px;color:#fff;font-weight:600;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:8px;text-decoration:none}
 .route{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:600}
 .route span.stop{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:3px 10px;border-radius:999px}
 .route span.arr{opacity:.7}
@@ -78,6 +79,7 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
     <span class="stop">Thessaloniki</span><span class="arr">→</span>
     <span class="stop">Home</span>
   </div>
+  <a class="drive" href="https://drive.google.com/drive/folders/1m8GabUtEYfSgQ3bkbq-Dz8kBh6arWIPc">📁 Full travel folder (Google Drive): tickets, bookings, PDFs</a>
 </div></header>
 
 <main>
@@ -94,12 +96,12 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
     <tr><td class="date">Fri 25 Dec</td><td><span class="place">Kozani</span><br><span class="country">Greece</span></td><td>Christmas</td><td>Studio in central Kozani <span class="tag ok">Booked</span></td></tr>
     <tr><td class="date">Sat 26 Dec</td><td><span class="place">Kozani</span><br><span class="country">Greece</span></td><td>—</td><td>Villa St Marina, Lefkovrysi <span class="tag ok">Booked</span></td></tr>
     <tr><td class="date">Sun 27 Dec</td><td><span class="place">Kozani → Memmingen</span><br><span class="country">Greece → Germany</span></td><td>✈ Thessaloniki 20:10 → Memmingen 21:30 <span class="tag ok">Booked</span></td><td>Limehome Memmingen <span class="tag ok">Booked</span></td></tr>
-    <tr><td class="date">Mon 28 Dec</td><td><span class="place">Memmingen → Füssen</span><br><span class="country">Germany</span></td><td>🏰 Neuschwanstein 14:25 <span class="tag ok">Booked</span></td><td>Hotel Hirsch, Füssen <span class="tag ok">Booked</span></td></tr>
+    <tr><td class="date">Mon 28 Dec</td><td><span class="place">Memmingen → Füssen</span><br><span class="country">Germany</span></td><td>🚆 Train Memmingen 10:01 → Füssen 11:42, change in Buchloe (car 5, seats 72 + 78) <span class="tag ok">Booked</span><br>🏰 Neuschwanstein 14:25 <span class="tag ok">Booked</span></td><td>Hotel Hirsch, Füssen <span class="tag ok">Booked</span></td></tr>
     <tr><td class="date">Tue 29 Dec</td><td><span class="place">Füssen</span><br><span class="country">Germany</span></td><td>🏰 Hohenschwangau 11:05 <span class="tag ok">Booked</span></td><td>Hotel Hirsch, Füssen <span class="tag ok">Booked</span></td></tr>
-    <tr><td class="date">Wed 30 Dec</td><td><span class="place">Füssen → Munich</span><br><span class="country">Germany</span></td><td>Train to Munich</td><td>Munich Airbnb <span class="tag ok">Booked</span></td></tr>
+    <tr><td class="date">Wed 30 Dec</td><td><span class="place">Füssen → Munich</span><br><span class="country">Germany</span></td><td>🚆 Train Füssen 10:20 → München Hbf 12:19, change in Buchloe. Hourly at :20; 12:20 is direct. Bayern-Ticket, buy in Füssen <span class="tag todo">To buy</span></td><td>Munich Airbnb <span class="tag ok">Booked</span></td></tr>
     <tr><td class="date">Thu 31 Dec</td><td><span class="place">Munich</span><br><span class="country">Germany</span></td><td>🎆 New Year's Eve</td><td>Munich Airbnb <span class="tag ok">Booked</span></td></tr>
     <tr><td class="date">Fri 1 Jan</td><td><span class="place">Munich</span><br><span class="country">Germany</span></td><td>New Year's Day (most shops closed)</td><td>Munich Airbnb <span class="tag ok">Booked</span></td></tr>
-    <tr><td class="date">Sat 2 Jan</td><td><span class="place">Munich → Thessaloniki</span><br><span class="country">Germany → Greece</span></td><td>✈ Nuremberg 17:00 → Thessaloniki 20:15 <span class="tag ok">Booked</span></td><td>Thessaloniki <span class="tag todo">Not booked yet</span></td></tr>
+    <tr><td class="date">Sat 2 Jan</td><td><span class="place">Munich → Thessaloniki</span><br><span class="country">Germany → Greece</span></td><td>🚆 Train München Hbf → Nürnberg Hbf, leave by ~12:00 <span class="tag todo">To buy</span><br>✈ Nuremberg 17:00 → Thessaloniki 20:15 <span class="tag ok">Booked</span></td><td>Thessaloniki <span class="tag todo">Not booked yet</span></td></tr>
     <tr><td class="date">Sun 3 Jan</td><td><span class="place">Thessaloniki → home</span><br><span class="country">Greece</span></td><td>Drive home</td><td>Home</td></tr>
   </tbody>
 </table>
@@ -164,7 +166,8 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
   <div class="sub">Füssen → München Hbf by train</div>
   <ul class="tl">
     <li><span class="t">by 11:00</span><span>Check out of Hotel Hirsch (07:00–11:00).</span></li>
-    <li><span class="t">late morning</span><span>🚆 Train Füssen → München Hbf. Direct regional trains run about every 2 hours and take about 2 h. <span class="tag todo">Times to confirm</span></span></li>
+    <li><span class="t">10:20</span><span>🚆 Train Füssen (platform 3) → Buchloe 11:28 (platform 2), change in 5 min to the 11:33 from platform 1 → <b>München Hbf 12:19</b>. Trains leave Füssen every hour at :20 (same change). The <b>12:20 is direct</b>, arriving 14:19, if you'd rather not change. Open seating, no reservations. <span class="tag todo">To buy</span></span></li>
+    <li><span class="t">ticket</span><span>🎫 <b>Bayern-Ticket</b> for 2 (about €47), bought in Füssen beforehand: in DB Navigator or at the station machine. Valid from 09:00 on any regional train, and on Munich's U-Bahn, S-Bahn, trams and buses for the rest of the day.</span></li>
     <li><span class="t">afternoon</span><span>🛏 <b>Munich Airbnb</b>, a rooftop studio, 30 Dec – 2 Jan (3 nights). Accepted by the host. Check the Airbnb app for the address and check-in details. <span class="tag ok">Booked</span></span></li>
   </ul>
 </div>
@@ -239,7 +242,7 @@ footer{color:var(--mute);font-size:.85rem;text-align:center;padding:30px 20px 40
   <li><span class="tag todo">To do</span><span>Book Thessaloniki for the night of 2 Jan.</span></li>
   <li><span class="tag ok">Done</span><span>Limehome online check-in. The door code arrives by email before arrival.</span></li>
   <li><span class="tag pending">Optional</span><span>Hotel Hirsch has no online check-in; you check in at reception. A short email saying you will drop bags around 12:45 on 28 Dec and check in after the castle tour is a nice-to-have, not required.</span></li>
-  <li><span class="tag todo">To do</span><span>Pick trains: Füssen → Munich (30 Dec) and Munich → Nuremberg (2 Jan). The Deutschlandticket or a Bayern-Ticket may be cheaper than single tickets for the regional legs.</span></li>
+  <li><span class="tag todo">To do</span><span>Buy Bayern-Tickets in Füssen: one for 30 Dec (Füssen → Munich, 10:20 or the direct 12:20) and, if you take a regional train, one for 2 Jan (Munich → Nuremberg; valid all day on a Saturday). Train times for 2 Jan still to pick.</span></li>
   <li><span class="tag todo">To do</span><span>Ryanair check-in is <b>already open</b> because you have reserved seats. Check in for both flights (FR1879 and FR4484) and save the boarding passes in the Ryanair app. Check-in at the airport costs extra.</span></li>
   <li><span class="tag todo">To do</span><span>WhatsApp Mi Cocina en Grecia (<a href="https://wa.me/306973954199">6973 954199</a>) about a dinner delivery on Sat 2 Jan around 21:30: which areas they deliver to, the delivery fee and the menu. Then book the Thessaloniki stay in an area they cover.</span></li>
   <li><span class="tag todo">To do</span><span>Call the Columbia Outlet Thessaloniki (2310 471780) on 24 Dec, before it closes at 20:00, and ask them to hold the coat in M and L until Sunday.</span></li>
